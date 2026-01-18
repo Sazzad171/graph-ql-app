@@ -1,0 +1,19 @@
+mutation CreatePost($input: CreatePostInput!) {
+  createPost(input: $input) {
+    id
+    title
+    body
+  }
+}
+
+mutation UpdatePost($id: ID!, $input: UpdatePostInput!) {
+  updatePost(id: $id, input: $input) {
+    id
+    title
+    body
+  }
+}
+
+mutation DeletePost($id: ID!) {
+  deletePost(id: $id)
+}
